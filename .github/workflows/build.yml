@@ -60,6 +60,13 @@ jobs:
           ./build-release.sh --codesign-identity -
           brew trust nikitabobko/tap
           ./install-from-sources.sh --dont-rebuild
+      - name: Upload release zip
+        if: matrix.os == 'macos-15'
+        uses: actions/upload-artifact@v4
+        with:
+          name: AeroSpace-lalt-ralt
+          path: .release/AeroSpace-v*.zip
+          if-no-files-found: error
       - name: cat ./.release/xcodebuild.log
         if: ${{ always() }}
         run: 'if test -f ./.release/xcodebuild.log; then cat ./.release/xcodebuild.log; fi'
