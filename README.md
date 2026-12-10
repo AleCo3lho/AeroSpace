@@ -1,5 +1,12 @@
 # AeroSpace Beta [![Build](https://github.com/nikitabobko/AeroSpace/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/nikitabobko/AeroSpace/actions/workflows/build.yml)
 
+> **Fork note (AleCo3lho):** branch [`feature/lalt-ralt`](https://github.com/AleCo3lho/AeroSpace/tree/feature/lalt-ralt) includes
+> upstream PR [#1714](https://github.com/nikitabobko/AeroSpace/pull/1714) work: `CGEvent` hotkeys plus left/right modifiers
+> (`lalt`, `ralt`, `lcmd`, `rcmd`, …). Example: `lalt-m = 'workspace M'` leaves AltGr free.
+>
+> Based on Nicolas Camenisch’s open PR; not yet rebased onto latest upstream `main`.
+
+
 <img src="./resources/Assets.xcassets/AppIcon.appiconset/icon.png" width="40%" align="right">
 
 AeroSpace is an i3-like tiling window manager for macOS
